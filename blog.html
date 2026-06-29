@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <html lang="en">
+  <meta charset="UTF-8">
+  <title> Blog page</title>
+  <link rel="stylesheet" href="css/style1.css">
+  <link rel="stylesheet" href="css/style3.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla+Tamil+Inclined:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+
+  <div class="topnav" id="myTopnav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="blog.html">Blog</a>
+    <a href="resume.html">Resume</a>
+    <a href="contactus.html">Contact</a>
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+      <i class="fa fa-bars"></i>
+    </a>
+  </div>
+
+
+  <script>
+    function myFunction() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+  </script>
+  <br>
+
+  <h4 style="color:lightblue; text-align:center;"> Have a look at the seven wonders of the world. </h4>
+  <hr style="width:78%">
+  <br>
+
+  <div class="slideshow-container">
+
+    <div class="mySlides fade">
+      <div class="numbertext">1 / 7 </div>
+      <img src="images/taj.jpg" style="width:100%">
+      <div class="text">Taj Mahal</div>
+    </div>
+
+    <div class="mySlides fade">
+      <div class="numbertext">2 / 7 </div>
+      <img src="images/wall.jpg" style="width:100%">
+      <div class="text">Great Wall of China</div>
+    </div>
+
+    <div class="mySlides fade">
+      <div class="numbertext">3 / 7 </div>
+      <img src="images/machu.jpg" style="width:100%">
+      <div class="text">Machu Picchu</div>
+    </div>
+
+    <div class="mySlides fade">
+      <div class="numbertext">4 / 7 </div>
+      <img src="images/petra.jpg" style="width:100%">
+      <div class="text">Petra</div>
+    </div>
+
+    <div class="mySlides fade">
+      <div class="numbertext">5 / 7 </div>
+      <img src="images/colosseum.jpg" style="width:100%">
+      <div class="text">The Colosseum</div>
+    </div>
+
+    <div class="mySlides fade">
+      <div class="numbertext">6 / 7 </div>
+      <img src="images/itsa.jpg" style="width:100%">
+      <div class="text">Chichen Itza</div>
+    </div>
+
+    <div class="mySlides fade">
+      <div class="numbertext">7/ 7 </div>
+      <img src="images/christ.jpg" style="width:100%">
+      <div class="text">Christ the Redeemer</div>
+    </div>
+
+  </div>
+
+  <br>
+
+  <div style="text-align:center">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+
+  </div>
+
+  <script>
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+        let i;
+        let slides = document.getElementsByClassName("mySlides");
+        let dots = document.getElementsByClassName("dot");
+
+        // Hide all slides
+        for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+
+        // Remove "active" class from dots
+        for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+        }
+
+        // Increment slide index and reset if necessary
+        slideIndex++;
+        if (slideIndex > slides.length) { slideIndex = 1; }
+
+        // Show the current slide and set active dot
+        slides[slideIndex - 1].style.display = "block";
+        dots[slideIndex - 1].className += " active";
+
+        // Automatically switch slides every 3 seconds
+        setTimeout(showSlides, 3000);
+    }
+
+    // Function to manually select slides using dots
+    function currentSlide(n) {
+        slideIndex = n - 1;
+        showSlides();
+    }
+
+
+
+</script>
+
+
+  <br>
+  <br>
+
+  <h4 style="color:lightblue; text-align:center;"> As a outgoing student, I am much interested in best and interesting
+    news of the year. I am really happy to show that to you too. </h4>
+  <hr style="width:85%">
+  <br>
+
+  <div class="timeline">
+    <div class="container left">
+      <div class="content">
+        <h2>2023</h2>
+        <p>Chandrayaan-3 made history by landing near the Moon’s south pole, proving that failure is just a stepping
+          stone to success. After Chandrayaan-2’s heartbreak, India came back stronger, becoming the first to reach this
+          uncharted territory. With the Pragyan rover exploring the surface, the mission isn’t just about science—it’s
+          about resilience, ambition, and making the impossible, possible! </p>
+      </div>
+    </div>
+
+
+    <div class="container right">
+      <div class="content">
+
+
+        <h2>2022</h2>
+        <p>The death of Queen Elizabeth II in 2022 marked not just the end of her reign but also the end of an era that
+          spanned over seven decades. Her reign had a profound impact on Britain, the Commonwealth, and the world at
+          large. As a figure of stability and continuity, her passing left a deep emotional and historical mark. The
+          transition of power to King Charles III signifies the beginning of a new chapter for the British monarchy, but
+          the legacy of Queen Elizabeth II will continue to resonate for years to come.</p>
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h2>2019</h2>
+        <p> Sri Lanka endured a series of crises— the 2019 Easter attacks shattered peace, the economic crisis brought
+          hardship, and COVID-19 deepened the struggle. Each blow tested the nation's resilience, forcing people to
+          fight for stability amidst chaos.</p>
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>2009</h2>
+        <p> In May 2009, Sri Lanka’s decades-long war ended, but not without unbearable loss. The land was silent, yet
+          echoes of gunfire and cries of the lost lingered in the air. Families were torn, homes turned to ashes, and
+          dreams buried with the fallen. Peace arrived, but at a heartbreaking cost—a scar too deep to fade, a wound
+          time struggles to heal </p>
+      </div>
+    </div>
+    <div class="container left">
+      <div class="content">
+        <h2>2004</h2>
+        <p>On December 26, 2004, a massive tsunami struck Sri Lanka, leaving devastation in its wake.It crashed in
+          without warning, swept away everything in sight, and left chaos behind. Thousands lost their homes, but amidst
+          the tragedy, the nation stood strong, proving that even the worst waves couldn’t wash away its resilience.</p>
+        <p>I was able to hear the impact of the disaster by read an extract from the book of Wave: Life and Memories
+          after the Tsunami written by Sonali Deraniyagala. </p>
+      </div>
+    </div>
+  </div>
+
+  <br>
+  <br>
+
+
+  <h4 style="color:lightblue; text-align:center; font-size:20px;"> Time to see some of my favourite videos. </h4>
+  <hr style="width:50%">
+  <br>
+  <div class="video-container">
+    <iframe width="350" height="240" src="https://www.youtube.com/embed/tSi2oqm3J28?si=RyNm43y5COWQxYg-"
+      title="YouTube video player" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+    <iframe width="350" height="240" src="https://www.youtube.com/embed/jEdfjuG0Fx4?si=QT8PR8yj0-P9mvH4"
+      title="YouTube video player" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <iframe width="350" height="240" src="https://www.youtube.com/embed/AN_zSoBIdRw?si=J2vnJ-IJOfsogWPX"
+      title="YouTube video player" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+
+
+
+  <br>
+  <br>
+  <br>
+
+  <h2 style="text-align:center;color:lightblue;">Some of My Own Writings</h2>
+  <hr style="width:50%">
+
+  <br>
+
+  <div class="row">
+    <div class="column">
+      <img src="images/wr1.jpg" style="width:100%" onclick="openModal();currentSlide(1)" class="hover-shadow cursor">
+    </div>
+    <div class="column">
+      <img src="images/wr2.jpg" style="width:100%" onclick="openModal();currentSlide(2)" class="hover-shadow cursor">
+    </div>
+    <div class="column">
+      <img src="images/wr3.jpg" style="width:100%" onclick="openModal();currentSlide(3)" class="hover-shadow cursor">
+    </div>
+    <div class="column">
+      <img src="images/wr4.jpg" style="width:100%" onclick="openModal();currentSlide(4)" class="hover-shadow cursor">
+    </div>
+  </div>
+
+  <div id="myModal" class="modal">
+    <span class="close cursor" onclick="closeModal()">&times;</span>
+    <div class="modal-content">
+
+      <div class="mySlides">
+        <div class="numbertext">1 / 4</div>
+        <img src="images/wr1.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides">
+        <div class="numbertext">2 / 4</div>
+        <img src="images/wr2.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides">
+        <div class="numbertext">3 / 4</div>
+        <img src="images/wr3.jpg" style="width:100%">
+      </div>
+
+      <div class="mySlides">
+        <div class="numbertext">4 / 4</div>
+        <img src="images/wr4.jpg" style="width:100%">
+      </div>
+
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+      <div class="caption-container">
+        <p id="caption"></p>
+      </div>
+
+
+      <div class="column">
+        <img class="demo cursor" src="images/wr1.jpg" style="width:100%" onclick="currentSlide(1)">
+      </div>
+      <div class="column">
+        <img class="demo cursor" src="images/wr2.jpg" style="width:100%" onclick="currentSlide(2)">
+      </div>
+      <div class="column">
+        <img class="demo cursor" src="images/wr3.jpg" style="width:100%" onclick="currentSlide(3)">
+      </div>
+      <div class="column">
+        <img class="demo cursor" src="images/wr4.jpg" style="width:100%" onclick="currentSlide(4)">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openModal() {
+      document.getElementById("myModal").style.display = "block";
+    }
+
+    function closeModal() {
+      document.getElementById("myModal").style.display = "none";
+    }
+
+    var slideIndex = 1;
+    showSlides(slideIndex);
+
+    function plusSlides(n) {
+      showSlides(slideIndex += n);
+    }
+
+    function currentSlide(n) {
+      showSlides(slideIndex = n);
+    }
+
+    function showSlides(n) {
+      var i;
+      var slides = document.getElementsByClassName("mySlides");
+      var dots = document.getElementsByClassName("demo");
+      var captionText = document.getElementById("caption");
+      if (n > slides.length) { slideIndex = 1 }
+      if (n < 1) { slideIndex = slides.length }
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex - 1].style.display = "block";
+      dots[slideIndex - 1].className += " active";
+      captionText.innerHTML = dots[slideIndex - 1].alt;
+    }
+  </script>
+
+  <br>
+  <br>
+
+
+  <h2 style="text-align:center;color:lightblue;">About my favouurite person Dr. APJ Abdul Kalam</h2>
+  <hr style="width:50%">
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <img src="images/kalam.jpg" alt="Dr.Kalam" style="width:400px;height:400px;">
+      </div>
+      <div class="flip-card-back">
+        <div class=".karla-tamil-inclined-bold">
+          <h4>அப்துல் கலாம்</h4>
+        </div>
+
+        <div class="karla-tamil-inclined-regular">
+          <p>அப்துல் கலாம் அவர்களின் வாழ்க்கை எளிமையாக இருந்தாலும், அவரது சாதனைகள், வாழ்க்கை வழிமுறைகள் மற்றும் கனவுகள்
+            இந்தியாவின் மரபில் ஒரு பெரும்பங்கு வகித்துள்ளது. அவர் ஒரு விஞ்ஞானியும், ஆசிரியருமானவர், மற்றும் நபி ஆனார்,
+            மேலும் அவர்கள் வாழ்க்கையை மற்றவர்களுக்கு உதவி செய்யவும், அவர்களின் கனவுகளை உண்மையாக மாற்றவும்
+            அர்ப்பணித்தார். </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <br><br>
+  <br><br>
+
+  <i onclick="myFunction(this)" class="fa fa-thumbs-up"></i>
+
+  <script>
+    function myFunction(x) {
+      x.classList.toggle("fa-thumbs-down");
+    }
+  </script>
+
+
+  <script>
+/* Toggle between adding and removing the "responsive" class to topnav when the user clicks on the icon */
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+
+</script> 
+  <br>
+
+</body>
+
+<footer>
+  &copy; 2025 My page
+</footer>
+
+
+
+</html>
+
+
